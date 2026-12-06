@@ -1,0 +1,20 @@
+{
+  "name": "dvclive",
+  "package": "dvclive",
+  "version": "1.0.0",
+  "title": "مكتبة dvclive — مكتبة dvclive للغة APL للغة APL",
+  "description": "مكتبة dvclive للغة APL. كلمات عربية للغة APL تلف حزمة dvclive.",
+  "entry": "dvclive_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dvclive"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dvclive"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dvclive"
+}
